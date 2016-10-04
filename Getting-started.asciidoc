@@ -28,7 +28,7 @@
 
 5. Set up class management:
      
-~     import org.junit.*;
+~     import org.junit.*; ~
      import org.junit.rules.TestName;
      import se.claremont.autotest.common.CliTestRunner;
      import se.claremont.autotest.common.Settings;
