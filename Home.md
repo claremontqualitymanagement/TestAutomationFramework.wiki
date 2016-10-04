@@ -1,7 +1,5 @@
 # Welcome to the TestAutomationFramework wiki!
 
-This wiki is divided into a few documents. 
-
 ## Getting started
 To get goind we suggest starting with the [Getting started](https://github.com/claremontqualitymanagement/TestAutomationFramework/wiki/Getting-started).
 
