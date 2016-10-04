@@ -2,7 +2,7 @@
 
 1. Make sure you have a Java development environment installed (IDE). The preferred way of accessing TAF currently is through maven. If you are un-sure of what IDE to use, the IntelliJ community edition certainly is sufficient. 
 
-## Adding dependency to TAD
+## Adding dependency to TAF
 
 ### For maven supported IDE's:
 
