@@ -63,6 +63,7 @@
              web.navigate("https://github.com/claremontqualitymanagement/TestAutomationFramework/");
              web.makeSureDriverIsClosed();
          }
+
      }
 
 6. The myFirstTest() class is your first test. The first time you run it a folder called TAF will be created in your home directory. The TAF folder will also have a file called runSettings.properties. This file will hold your run settings, and may be altered.
