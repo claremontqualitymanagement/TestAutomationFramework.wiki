@@ -9,12 +9,11 @@
 2. Create a new project for your tests within your IDE. 
 
 3. In your maven pom.xml file, add the followin dependency under the dependencies tag:
-```        <dependency>
+        <dependency>
                <groupId>com.github.claremontqualitymanagement</groupId>
                <artifactId>TestAutomationFramework</artifactId>
-               <!--<version>v1.0.1-beta-36</version>-->
                <version>v1.0.1-beta74</version>
-           </dependency>```
+           </dependency>
 
 ### For non-maven projects:
 
@@ -28,7 +27,7 @@
 
 5. Set up class management:
      
-```     import org.junit.*; 
+     import org.junit.*; 
      import org.junit.rules.TestName;
      import se.claremont.autotest.common.CliTestRunner;
      import se.claremont.autotest.common.Settings;
@@ -62,7 +61,7 @@
              web.navigate("https://github.com/claremontqualitymanagement/TestAutomationFramework/");
              web.makeSureDriverIsClosed();
          }
-     }```
+     }
 
 6. The myFirstTest() class is your first test. The first time you run it a folder called TAF will be created in your home directory. The TAF folder will also have a file called runSettings.properties. This file will hold your run settings, and may be altered.
 
