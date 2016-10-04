@@ -66,5 +66,12 @@
 
 6. The myFirstTest() class is your first test. The first time you run it a folder called TAF will be created in your home directory. The TAF folder will also have a file called runSettings.properties. This file will hold your run settings, and may be altered.
 
-7. Feel free to edit the test method, and add new ones. When more than one test case is run in the same test execution a summary report will also be created. Test run logs can be found in the TAF folder in your user home folder.
+7. Feel free to edit the test method, and add new ones. If you write the word 'web' and a dot you can then access all the web interaction methods. 
+
+When more than one test case is run in the same test execution a summary report will also be created. Test run logs can be found in the TAF folder in your user home folder.
+
+If you want to access test capabilities for REST, just 
+     add RestSupport rest; 
+at the top of the class (just like the WebInteractionMethods is declared with the web instance). Then add the instansiation in the @Before method, just like the web one. The same goes for file management, that is included through the 
+     private FileTester file;
 
