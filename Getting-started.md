@@ -27,36 +27,36 @@
 4. Create a new class for your tests and make sure it extends the TestSet class of TAF.
 
 5. Set up class management:
-
+     
      import org.junit.*;
      import org.junit.rules.TestName;
      import se.claremont.autotest.common.CliTestRunner;
      import se.claremont.autotest.common.Settings;
      import se.claremont.autotest.common.TestSet;
-
+     
      public class MinaSidorTests extends TestSet {
          @SuppressWarnings("CanBeFinal")
          @Rule public TestName currentTestName = new TestName();
          private WebInteractionMethods web;
-
+         
          @Before
          public void testSetup(){
              startUpTestCase(currentTestName.getMethodName());
              web = new WebInteractionMethods(currentTestCase);
              name = this.getClass().getSimpleName();
          }
-
+         
          @After
          public void testTearDown(){
              wrapUpTestCase();
          }
-
+         
          @AfterClass
          public static void ClassTearDown(){
              CliTestRunner.testRun.reporters.evaluateTestSet(CliTestRunner.testRun.currentTestSet);
              CliTestRunner.testRun.reporters.report();
          }
-
+         
          @Test
          public void myFirstTest(){
              web.navigate("https://github.com/claremontqualitymanagement/TestAutomationFramework/");
