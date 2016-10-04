@@ -9,6 +9,7 @@
 2. Create a new project for your tests within your IDE. 
 
 3. In your maven pom.xml file, add the followin dependency under the dependencies tag:
+
         <dependency>
                <groupId>com.github.claremontqualitymanagement</groupId>
                <artifactId>TestAutomationFramework</artifactId>
@@ -34,6 +35,7 @@
      import se.claremont.autotest.common.TestSet;
      
      public class MinaSidorTests extends TestSet {
+
          @SuppressWarnings("CanBeFinal")
          @Rule public TestName currentTestName = new TestName();
          private WebInteractionMethods web;
