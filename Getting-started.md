@@ -27,6 +27,7 @@
 4. Create a new class for your tests and make sure it extends the TestSet class of TAF.
 
 5. Set up class management:
+
      import org.junit.*;
      import org.junit.rules.TestName;
      import se.claremont.autotest.common.CliTestRunner;
