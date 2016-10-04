@@ -1,7 +1,7 @@
 # Welcome to the TestAutomationFramework wiki!
 
 ## Getting started
-To get goind we suggest starting with the [Getting started](https://github.com/claremontqualitymanagement/TestAutomationFramework/wiki/Getting-started).
+To get going we suggest starting with the [Getting started](https://github.com/claremontqualitymanagement/TestAutomationFramework/wiki/Getting-started).
 
 ## TAF Introduction
 For a more comprehensive documentation on the TAF architecture, look into the [TAF Introduction](https://github.com/claremontqualitymanagement/TestAutomationFramework/blob/master/documentation/TAF%20introduction.html). This file, however, is best viewed copied locally and opened in a browser. The TAF introduction originally was an architecture document, and as such also include information on 
