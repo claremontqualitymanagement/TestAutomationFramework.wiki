@@ -24,6 +24,8 @@
 
 ## Setting up a test class
 
+<img src="http://yuml.me/diagram/scruffy/class/[TestSet]^[MyTest|test()], [MyTest|test()]-1..*->[TestActions], [TestActions]->[WebInteractionMethods|navigate()+click()], [TestActions]->[NavigationMechanism[loggedIn()]], [NavigationMechanism[loggedIn()]->[LandingPage|DomElement]" >
+
 4. Create a new class for your tests and make sure it extends the TestSet class of TAF.
 
 5. Set up class management:
@@ -79,4 +81,3 @@ If you want to access test capabilities for REST, just
 at the top of the class (just like the WebInteractionMethods is declared with the web instance). Then add the instansiation in the @Before method, just like the web one. The same goes for file management, that is included through the 
 
      private FileTester file;
-
