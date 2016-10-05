@@ -24,8 +24,6 @@
 
 ## Setting up a test class
 
-<img src="http://yuml.me/diagram/scruffy/class/[TestSet]^[MyTest|test()], [MyTest|test()]-1..*->[TestActions], [TestActions]->[WebInteractionMethods|navigate()+click()], [TestActions]->[NavigationMechanism[loggedIn()]], [NavigationMechanism[loggedIn()]->[LandingPage|DomElement]" >
-
 4. Create a new class for your tests and make sure it extends the TestSet class of TAF.
 
 5. Set up class management:
