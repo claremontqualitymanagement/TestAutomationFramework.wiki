@@ -17,4 +17,6 @@ For a more comprehensive documentation on the TAF architecture, look into the [T
 
 ...and more. 
 
+## Contributers are also welcome to our Trello board
+We currently use [Trello](https://trello.com/b/TSvWLolX/release-1) for task management. We'll grant permission for any contributor.
 
