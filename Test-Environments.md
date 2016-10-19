@@ -1,0 +1,1 @@
+The TAF solutions uses "Droplets" from [DigitalOcean](https://cloud.digitalocean.com/login) in order to run both internal and external automated tests.
