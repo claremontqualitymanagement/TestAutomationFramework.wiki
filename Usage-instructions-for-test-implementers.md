@@ -20,7 +20,7 @@ The test summary report is produced as the last step of a test run, but only if 
 
 The summary report is always saved to the testRunLogFolder in the baseLogFolder specified in the settings. It always has the same name:
 
-'_summaryReport.html'
+`_summaryReport.html`
 
 The underscore character in the report name is there to make sure the summary is always on top if the folder content is listed in alphabetical order.
 The summary report always shows a **statistics **summary of the test cases executed and a **listing** of the results of each test case - with links to the test case logs.
@@ -101,6 +101,7 @@ The convention of using _app _as the test action object instance eases for non-p
 Since several test cases might share test steps it is beneficial to gather the test steps as test actions in a test actions class for the application under test.
 
 An example of a test actions class can be seen below. This class also utilizes a separate navigation mechanism class in order to keep the test actions short and reduce code maintenance. The navigation mechanism class also has the benefit of turing navigation into a pattern, making logging more consistent and thorough. It also makes test execution robust since checks for correct application state can be implemented with ease.
+
 `class DemoTestActions {
     final WebInteractionMethods web;
     final DemoNavigationMechanism nav;
@@ -144,15 +145,14 @@ Known errors can be added to both test cases and test sets. Known errors are tre
 If this error is triggered (all the stated pattern strings are found on testCaseLog rows for the test case) the test case is considered to have triggered a known error.
 
 _Known errors can also be stated for full test sets:_
-`
-      public class DemoTests extends TestSet {
+
+      `public class DemoTests extends TestSet {
           DemoTestActions demoTestActions ;
 
           @BeforeClass
           public void ClassInitialize(){
-              addKnownError("My pages cannot yet be opened.", "The current page title was expected to be 'My pages', but was*");
-          }
- `
+              addKnownError("My pages cannot yet be opened.", "The current page title was expected to be 'My pages', but was*");}`
+          
 ***
 ###Note:
 
@@ -164,6 +164,7 @@ Matching only occur in testCaseLog post entries containing erroneous messages. L
 * Verification problem
 * Execution problem
 * Framework error
+
 ***
 
 # Using the command line interface
