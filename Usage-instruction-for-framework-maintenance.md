@@ -119,21 +119,21 @@ To introduce new reporting mechanisms for test runs, or to discontinue some of t
 
 ***
 
-# Packages in framework
+## Packages in framework
 
 The framework code has been divided into packages for ease of understanding.
 _Packages_:
-`se.claremont.autotest.common	Core functionality of the framework. Logging, test entities, management of known errors.
-se.claremont.autotest.support	Optional methods for data management, static methods and debugging.
-Driver glue code	A package for each driver. For example 'se.claremont.autotest.webdrivergluecode'.
-Technology/interface support packages	A package to enable access to each technology or interface type. For example 'se.claremont.autotest.websupport'`
+* `se.claremont.autotest.common`	Core functionality of the framework. Logging, test entities, management of known errors.
+* `se.claremont.autotest.support`	Optional methods for data management, static methods and debugging.
+* `Driver glue code`	A package for each driver. For example 'se.claremont.autotest.webdrivergluecode'.
+* `Technology/interface support packages`	A package to enable access to each technology or interface type. For example 'se.claremont.autotest.websupport'
 
-Current dependencies
+##Current dependencies
 
 Several dependencies are used in the solution. These are referenced via the maven pom-file.
 
-# Current dependencies include:
-`
-* JUnit	Test runner.
-* Selenium WebDriver	Driver for web based systems. Chosen for multi-browser support.
-* OkHttp3	HTTP driver, for REST interface support.`
+ **Current dependencies include**:
+
+* `JUnit`	Test runner.
+* `Selenium WebDriver`	Driver for web based systems. Chosen for multi-browser support.
+* `OkHttp3`	HTTP driver, for REST interface support.
