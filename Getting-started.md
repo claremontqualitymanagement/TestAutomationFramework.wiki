@@ -22,7 +22,7 @@
 
 3. Import the jar file as a dependency to your project.
 
-## Setting up a test class
+### Setting up a test class
 
 4. Create a new class for your tests and make sure it extends the TestSet class of TAF.
 
