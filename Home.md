@@ -4,7 +4,7 @@
 To get going we suggest starting with the [Getting started](https://github.com/claremontqualitymanagement/TestAutomationFramework/wiki/Getting-started).
 
 ## TAF Introduction
-For a more comprehensive documentation on the TAF architecture, look into the [**TAF Introduction**](http://46.101.193.212/TAF/documentation/TAF%20introduction.html). This file, however, is best viewed copied locally and opened in a browser. The TAF introduction originally was an architecture document, and as such also include information on 
+For a more comprehensive documentation on the TAF architecture, look into the [**TAF Introduction**](http://46.101.193.212/TAF/documentation/TAF%20introduction.html). The TAF introduction originally was an architecture document, and as such also include information on 
 * The basics concepts behind TAF
 * How-to's
 * Code components
@@ -16,6 +16,8 @@ For a more comprehensive documentation on the TAF architecture, look into the [*
 * Command line interface usage
 
 ...and more. 
+
+Much of this information now also exist on this Wiki, but on separate pages.
 
 ## Contributors are also welcome to our Trello board
 We currently use [Trello](https://trello.com/b/TSvWLolX/release-1) for task management. We'll grant permission for any contributor.
