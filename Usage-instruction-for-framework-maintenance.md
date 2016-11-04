@@ -70,7 +70,7 @@ When designing a glue class for a new driver it's beneficial to use log identifi
 # Creating a plug-in
 This framework support three kinds of plugins. Either new driver plugins, or new reporting plugins for test runs, or new reporting plugins for test cases.
 
----------------------------- Infoga bild-------------------------------------------------------
+![Plugin structure](http://46.101.193.212/TAF/images/pluginstructure.JPG)
 
 ## GUI Driver plugins
 
