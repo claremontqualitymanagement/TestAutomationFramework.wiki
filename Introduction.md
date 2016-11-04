@@ -53,7 +53,7 @@ Using standard Java and standard Java components integration with CI servers are
 # Intended structural layout
 Given that this documentation is included in the code itself, the code itself might be alterable. However, the intended structural layout is described below.
 
----------------------------- Infoga bild-------------------------------------------------------
+![Structural layout](http://46.101.193.212/TAF/images/architecture.JPG)
 
 The user describes the tests in test specifications. The test specifications consist of test action calls. The test actions make use of GUI elements described in page objects and navigational components that also make use of GUI elements of page objects, but possibly also from test data factories.
 
