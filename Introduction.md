@@ -73,9 +73,7 @@ The information entities in the system include:
 * Test set
 * Test case
 
----------------------------- Infoga bild-------------------------------------------------------
-
-
+![Information structure](http://46.101.193.212/TAF/documentation/informationStructure.html)
 
 Each test execution is a new test run.
 A test run can run tests from many test sets.
