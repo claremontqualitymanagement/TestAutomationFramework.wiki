@@ -47,8 +47,8 @@ For a more comprehensive documentation on the TAF architecture, look into the [*
 
 Much of this information now also exist on this Wiki, but on separate pages.
 
-## Contributors are also welcome to our Trello board
-We currently use [Trello](https://trello.com/b/TSvWLolX/release-1) for task management. We'll grant permission for any contributor.
+## Contributors are also welcome to our task board
+We currently use [GitHub](https://github.com/claremontqualitymanagement/TestAutomationFramework/projects/1) for task management. We'll grant permission for any contributor.
 
 ***
 
