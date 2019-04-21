@@ -3,7 +3,7 @@
 ## Getting started
 To get going we suggest starting with the [Getting started](https://github.com/claremontqualitymanagement/TestAutomationFramework/wiki/Getting-started).
 
-To enable TAF via maven dependency reference, please put the following in your pom.xml file <dependencies> section:
+To enable TAF via maven dependency reference, please put the following in your pom.xml file dependencies section:
 
         <dependency>
             <groupId>com.github.claremontqualitymanagement.TestAutomationFramework</groupId>
