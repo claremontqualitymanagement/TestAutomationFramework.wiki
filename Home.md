@@ -8,7 +8,7 @@ To enable TAF via maven dependency reference, please put the following in your p
         <dependency>
             <groupId>com.github.claremontqualitymanagement.TestAutomationFramework</groupId>
             <artifactId>TafFull</artifactId>
-            <version>LATEST</version>
+            <version>3.0.9</version>
         </dependency>
 
 Of course you can replace the LATEST version tag with whichever version tag you want to use. Release history can be found at https://github.com/claremontqualitymanagement/TestAutomationFramework/releases.
